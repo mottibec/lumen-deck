@@ -1,0 +1,35 @@
+{
+  "name": "@lumen-deck/scenes",
+  "version": "0.1.0",
+  "description": "Cinematic, brand-parameterised scenes, parts and transitions for @lumen-deck/engine.",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./util": "./src/util.ts",
+    "./meta": "./src/meta.ts",
+    "./parts/*": "./src/parts/*.ts"
+  },
+  "files": [
+    "src",
+    "README.md"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc -p . --noEmit",
+    "catalog": "node scripts/catalog.mjs"
+  },
+  "peerDependencies": {
+    "@lumen-deck/engine": "*",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@lumen-deck/engine": "*",
+    "@types/three": "^0.187.0",
+    "pngjs": "^7.0.0",
+    "three": "^0.187.0",
+    "typescript": "^5.9.0",
+    "vitest": "^5.1.2"
+  }
+}

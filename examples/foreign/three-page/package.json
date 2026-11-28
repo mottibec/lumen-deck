@@ -1,0 +1,8 @@
+{
+  "name": "@lumen-deck/fixture-three-page",
+  "private": true,
+  "description": "A plain three.js page with a requestAnimationFrame loop and a CSS-animated title. No lumen-deck code: opened through the virtual-clock adapter.",
+  "devDependencies": {
+    "three": "^0.187.0"
+  }
+}

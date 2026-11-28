@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "lumen-deck": {
+      "command": "npx",
+      "args": ["--no-install", "lumen-deck-mcp"]
+    }
+  }
+}

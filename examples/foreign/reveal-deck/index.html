@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tidewater Field Notes</title>
+<link rel="stylesheet" href="node_modules/reveal.js/dist/reset.css">
+<link rel="stylesheet" href="node_modules/reveal.js/dist/reveal.css">
+<link rel="stylesheet" href="node_modules/reveal.js/dist/theme/night.css">
+<style>
+  .reveal .tide { display: inline-block; width: 120px; height: 120px; border-radius: 24px; background: #3fa9f5; }
+  .reveal .row { display: flex; gap: 32px; justify-content: center; }
+</style>
+</head>
+<body>
+<div class="reveal">
+  <div class="slides">
+    <section id="welcome">
+      <h1>Tidewater Field Notes</h1>
+      <p>A season of measuring an imaginary estuary</p>
+      <aside class="notes">Open with the map; pause before the title lands.</aside>
+    </section>
+    <section id="findings">
+      <h2>Three findings</h2>
+      <ul>
+        <li class="fragment">Salinity peaks two hours after high tide</li>
+        <li class="fragment">Reed beds slow the ebb by a third</li>
+        <li class="fragment highlight-blue">Herons follow the warm channel</li>
+      </ul>
+      <aside class="notes">One finding per click. Linger on the herons.</aside>
+    </section>
+    <section id="layout" data-auto-animate>
+      <h2>Sampling grid</h2>
+      <div class="row"><span class="tide" data-id="a"></span><span class="tide" data-id="b"></span></div>
+      <aside class="notes">Before: two stations.</aside>
+    </section>
+    <section id="layout-grown" data-auto-animate>
+      <h2>Sampling grid, extended</h2>
+      <div class="row">
+        <span class="tide" data-id="a" style="background:#f5a83f;width:200px"></span>
+        <span class="tide" data-id="b" style="border-radius:60px"></span>
+        <span class="tide fragment" data-id="c" style="background:#7bd88f"></span>
+      </div>
+      <aside class="notes">After: the stations move and a third appears on click.</aside>
+    </section>
+  </div>
+</div>
+<script src="node_modules/reveal.js/dist/reveal.js"></script>
+<script>Reveal.initialize({ hash: true, controls: true, progress: true, transition: "slide" });</script>
+</body>
+</html>

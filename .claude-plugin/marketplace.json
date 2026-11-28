@@ -1,0 +1,13 @@
+{
+  "name": "lumen-deck",
+  "owner": { "name": "Motti Bechhofer" },
+  "description": "Make GPU-rendered presentations that look like film: engine, studio, scene library and a Claude crew.",
+  "plugins": [
+    {
+      "name": "lumen-deck",
+      "source": "./plugin",
+      "description": "A studio for GPU-rendered presentations: story, scenes, shaders, verification and delivery.",
+      "version": "0.2.0"
+    }
+  ]
+}

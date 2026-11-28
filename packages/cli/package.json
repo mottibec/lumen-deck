@@ -1,0 +1,35 @@
+{
+  "name": "@lumen-deck/cli",
+  "version": "0.1.0",
+  "description": "The `studio` command: scaffold, develop, shoot, trace and export lumen-deck presentations.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "studio": "./bin/studio.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "templates"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "typecheck": "tsc -p . --noEmit"
+  },
+  "dependencies": {
+    "@lumen-deck/actions": "*",
+    "@lumen-deck/driver": "*",
+    "@lumen-deck/importer": "*",
+    "pdf-lib": "^1.17.1",
+    "tsx": "^4.23.0",
+    "@lumen-deck/adapters": "*",
+    "@lumen-deck/studio": "*",
+    "vite": "^8.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.0"
+  }
+}

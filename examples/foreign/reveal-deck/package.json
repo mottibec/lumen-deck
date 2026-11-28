@@ -1,0 +1,8 @@
+{
+  "name": "@lumen-deck/fixture-reveal-deck",
+  "private": true,
+  "description": "A small reveal.js deck (slides, fragments, notes, auto-animate). No lumen-deck code: opened through the reveal adapter.",
+  "devDependencies": {
+    "reveal.js": "^5.2.1"
+  }
+}

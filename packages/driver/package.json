@@ -1,0 +1,35 @@
+{
+  "name": "@lumen-deck/driver",
+  "version": "0.1.0",
+  "description": "Drive a lumen-deck presentation in real-GPU Chromium: shots, contact sheets, diffs, frame traces and frame-exact export.",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "files": [
+    "src"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "test:e2e": "tsx test/e2e.ts",
+    "typecheck": "tsc -p . --noEmit"
+  },
+  "dependencies": {
+    "playwright": "^1.65.1",
+    "pngjs": "^7.0.0",
+    "@lumen-deck/adapters": "*",
+    "@lumen-deck/protocol": "*"
+  },
+  "devDependencies": {
+    "@lumen-deck/engine": "*",
+    "@types/node": "^24.0.0",
+    "@types/pngjs": "^6.0.5",
+    "tsx": "^4.23.0",
+    "typescript": "^5.9.0",
+    "vitest": "^5.1.2"
+  }
+}

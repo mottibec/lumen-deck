@@ -1,0 +1,12 @@
+export * from "./ir.ts";
+export { parseXml, type XNode } from "./xml.ts";
+export { detectKpis } from "./kpi.ts";
+export { parsePptx, parseChart, imageSize, type AssetSink } from "./pptx.ts";
+export { parsePdf, renderPdf } from "./pdf.ts";
+export { importLive } from "./live.ts";
+export { officeToPdf, findOffice, renderIr, contactSheet, slideCaption, type SheetCell } from "./render.ts";
+export { importDeck, readIr, sourceKind, IR_FILE, type ImportOptions, type ImportResult } from "./import.ts";
+export { audit, auditMarkdown, measureContrast, contrastRatio, luminance, layoutOf, arcScores, MIN_TEXT_PX, MAX_WORDS, type Audit, type SlideAudit, type TraceSummary, type Phase } from "./audit.ts";
+export { parsePlan, planActions, planAssets, planMarkdown, coverage, rewriteAssets, upgradePlan, planScene, PUBLIC_ASSETS, type UpgradePlan, type PlanScene, type ActionCall, type Coverage } from "./plan.ts";
+export { port, type PortOptions, type PortResult, type Scaffold } from "./port.ts";
+export { runAudit, traceDeck, compareSheet, type AuditRun } from "./workflow.ts";

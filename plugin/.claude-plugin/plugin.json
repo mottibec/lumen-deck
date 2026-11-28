@@ -1,0 +1,7 @@
+{
+  "name": "lumen-deck",
+  "version": "0.2.0",
+  "description": "A studio for GPU-rendered presentations: a director, a storyteller, a scene builder, a GPU writer, a verifier and a presentation builder, plus real-GPU screenshot and frame-time tools.",
+  "author": { "name": "Motti Bechhofer" },
+  "keywords": ["webgl", "three.js", "glsl", "presentation", "keynote", "gpu"]
+}

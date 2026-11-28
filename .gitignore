@@ -1,0 +1,7 @@
+node_modules
+dist
+shots
+*.tsbuildinfo
+.DS_Store
+renders
+.studio

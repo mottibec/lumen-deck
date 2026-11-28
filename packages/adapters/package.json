@@ -1,0 +1,27 @@
+{
+  "name": "@lumen-deck/adapters",
+  "version": "0.1.0",
+  "description": "Studio Protocol adapters for decks not built with @lumen-deck/engine: a virtual clock for any animated page, reveal.js, Slidev, impress.js, and a server that injects them.",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./node": "./src/node/index.ts",
+    "./templates/custom-engine": "./templates/custom-engine.ts"
+  },
+  "files": ["src", "templates"],
+  "sideEffects": ["./src/browser.ts"],
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc -p . --noEmit"
+  },
+  "dependencies": {
+    "@lumen-deck/protocol": "*",
+    "esbuild": "^0.28.2"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.0",
+    "vitest": "^5.1.2"
+  }
+}

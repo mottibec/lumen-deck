@@ -1,0 +1,21 @@
+{
+  "name": "@lumen-deck/protocol",
+  "version": "0.1.0",
+  "description": "The Studio Protocol: the window.deck contract any presentation can implement to be driven by lumen-deck, with a conformance checker.",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./check": "./src/check.ts"
+  },
+  "files": ["src"],
+  "sideEffects": false,
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc -p . --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.0",
+    "vitest": "^5.1.2"
+  }
+}
